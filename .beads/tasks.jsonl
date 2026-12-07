@@ -1,1 +1,3 @@
 {"id": "bd-001", "title": "Configure AI provider secret for gh-aw agentic workflows", "status": "done", "priority": 1, "depends_on": [], "notes": "Configured GEMINI_API_KEY in repo Actions secrets and switched gh-aw workflows to engine: gemini."}
+
+{"id": "bd-002", "title": "Add stdlib exhibitor CSV ingestion, pure-SQL CPQM report, and CLI entrypoint", "status": "in_progress", "priority": 1, "depends_on": ["bd-001"], "notes": "Adds synthetic sample_exhibitors.csv, cli.py, and unit tests while keeping dependencies = []."}

@@ -17,4 +17,10 @@ This repository enforces three statistical and operational disciplines:
 ```bash
 pip install pytest
 pytest -v
+
+# Run deterministic SHA-256 holdout & CPQM report on a trade-show exhibitor CSV
+PYTHONPATH=src python3 -m signal_holdout_lab.cli \
+  --csv datasets/sample_exhibitors.csv \
+  --experiment whx-2027 \
+  --spend-eur 1200
 ```
